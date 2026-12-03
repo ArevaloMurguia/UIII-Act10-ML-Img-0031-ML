@@ -1,0 +1,13 @@
+﻿Cuenta_ID,Depositos_Efectivo_Mes,Paises_Destino,Etiqueta,Resultado_Modelo,Prediccion,Resultado_Final
+CTA-001,2,1,0,Normal,0,Normal confirmada
+CTA-002,3,1,0,Normal,0,Normal confirmada
+CTA-003,45,9,1,Normal,0,Sospechosa confirmada
+CTA-004,52,11,1,Inusual,1,Sospechosa confirmada
+CTA-005,1,1,-1,Normal,0,Sin anomalia detectada
+CTA-006,3,2,-1,Inusual,1,Posible actividad inusual
+CTA-007,2,1,-1,Normal,0,Sin anomalia detectada
+CTA-008,4,1,-1,Normal,0,Sin anomalia detectada
+CTA-009,48,8,-1,Normal,0,Sin anomalia detectada
+CTA-010,55,10,-1,Inusual,1,Posible actividad inusual
+CTA-011,42,9,-1,Normal,0,Sin anomalia detectada
+CTA-012,50,12,-1,Inusual,1,Posible actividad inusual
